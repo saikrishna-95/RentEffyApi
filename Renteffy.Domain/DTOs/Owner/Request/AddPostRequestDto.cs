@@ -20,6 +20,8 @@ namespace Renteffy.Domain.DTOs.Owner.Request
         public decimal? Longitude { get; set; }
         public int TotalFloors { get; set; }
         public int TotalRooms { get; set; }
+        public int? CheckInTimeId { get; set; }
+        public int? CheckOutTimeId { get; set; }
         public List<RoomPricingDto> RoomPricing { get; set; }
         public List<RoomStayingPeriodPricingDto> RoomStayingPeriodPricing { get; set; } = new();
         public List<PgBedRequestDto> Beds { get; set; } = new();

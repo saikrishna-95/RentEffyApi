@@ -29,9 +29,9 @@ namespace Renteffy.Domain.DTOs.Owner.Response
         public int TotalFloors { get; set; }
         public int TotalRooms { get; set; }
         public int Status { get; set; }
-
+        public int? CheckInTimeId { get; set; }
+        public int? CheckOutTimeId { get; set; }
         public List<RoomPricingDto> RoomPricing { get; set; }
-
         public List<PostMediaDto> Media { get; set; }
         public List<AmenitiesDto> Amenities { get; set; }
         public List<StayingPeriodsPostDto> StayingPeriods { get; set; }
