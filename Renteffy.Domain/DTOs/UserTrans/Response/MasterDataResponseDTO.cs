@@ -15,5 +15,7 @@ namespace Renteffy.Domain.DTOs.UserTrans.Response
         public List<RoomResponseDto> Rooms { get; set; }
         public List<StayingPeriodResponseDto> StayingPeriods { get; set; }
         public List<BedResponseDto> Beds { get; set; } = new();
+        public List<CheckInTimeResponseDto> CheckInTimes { get; set; } = new List<CheckInTimeResponseDto>();
+        public List<CheckOutTimeResponseDto> CheckOutTimes { get; set; } = new List<CheckOutTimeResponseDto>();
     }
 }

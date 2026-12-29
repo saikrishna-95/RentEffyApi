@@ -165,6 +165,7 @@ builder.Services.AddScoped<IUserBookingsAndPaymentsApplication, UserBookingsAndP
 builder.Services.AddScoped<IAddPropertyApplication, AddPropertyApplication>();
 builder.Services.AddScoped<IGetAllPropertiesApplication, GetAllPropertiesApplication>();    
 builder.Services.AddScoped<IPropertyBookingApplication, PropertyBookingApplication>();
+builder.Services.AddScoped<IUserAccountApplication, UserAccountApplication>();
 
 builder.Services.AddScoped<IUserAuthDomain, UserAuthDomain>();
 builder.Services.AddScoped<IUserRegistrationDomain, UserRegistrationDomain>();
@@ -175,6 +176,7 @@ builder.Services.AddScoped<IGetPostsByOwnerDomain, GetPostsByOwnerDomain>();
 builder.Services.AddScoped<IUserBookingsAndPaymentsDomain, UserBookingsAndPaymentsDomain>();
 builder.Services.AddScoped<IAddPropertyDomain, AddPropertyDomain>();
 builder.Services.AddScoped<IGetAllPropertiesDomain, GetAllPropertiesDomain>();
+builder.Services.AddScoped<IUserAccountDomain, UserAccountDomain>();
 
 builder.Services.AddScoped<IUserReadPersistance, UserReadPersistance>();
 builder.Services.AddScoped<IUserRegistrationPersistence, UserRegistrationPersistence>();
@@ -186,6 +188,7 @@ builder.Services.AddScoped<IUserBookingsAndPaymentsPersistance, UserBookingsAndP
 builder.Services.AddScoped<IAddPostPropertyPersistence, AddPostPropertyPersistence>();
 builder.Services.AddScoped<IGetAllPropertiesPersistance, GetAllPropertiesPersistance>();
 builder.Services.AddScoped<IPropertyBookingPersistence, PropertyBookingPersistence>();
+builder.Services.AddScoped<IUserAccountPersistance, UserAccountPersistance>();
 
 var app = builder.Build();
 //app.UseForwardedHeaders(new ForwardedHeadersOptions

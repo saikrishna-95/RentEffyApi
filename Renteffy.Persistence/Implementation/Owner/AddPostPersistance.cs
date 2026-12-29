@@ -145,6 +145,8 @@ namespace Renteffy.Persistence.Implementation.Owner
             parameters.Add("@TotalFloors", request.TotalFloors);
             parameters.Add("@TotalRooms", request.TotalRooms);
             parameters.Add("@Status", 1);
+            parameters.Add("@CheckInTimeId", request.CheckInTimeId);
+            parameters.Add("@CheckOutTimeId", request.CheckOutTimeId);
             // 🔑 TVP parameter
             parameters.Add("@RoomPricing", pricingTable.AsTableValuedParameter("RoomPricingList"));
             parameters.Add("@RoomStayingPeriodPricing", roomStayingPeriodPricingTable.AsTableValuedParameter("RoomStayingPeriodPricingList"));
@@ -450,7 +452,8 @@ namespace Renteffy.Persistence.Implementation.Owner
             parameters.Add("@Longitude", request.Longitude);
             parameters.Add("@TotalFloors", request.TotalFloors);
             parameters.Add("@TotalRooms", request.TotalRooms);
-
+            parameters.Add("@CheckInTimeId", request.CheckInTimeId);
+            parameters.Add("@CheckOutTimeId", request.CheckOutTimeId);
             parameters.Add("@RoomPricing", pricingTable.AsTableValuedParameter("RoomPricingList"));
             parameters.Add("@RoomStayingPeriodPricing", roomStayingPeriodPricingTable.AsTableValuedParameter("RoomStayingPeriodPricingList"));
             parameters.Add("@Beds", bedsTable.AsTableValuedParameter("dbo.PgBedList"));

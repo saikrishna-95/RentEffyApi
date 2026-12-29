@@ -150,6 +150,27 @@ namespace Renteffy.Api.Controllers.User
                             BedTypeId = x.BedTypeId,
                             IsActive = x.IsActive
                         }).ToListAsync(),
+                CheckInTimes = await _context.M_CheckInTimes_MT
+                        .AsNoTracking()
+                        .Where(x => x.IsActive == 1)
+                        .OrderBy(x => x.CheckInTime)
+                        .Select(x => new CheckInTimeResponseDto
+                        {
+                            CheckInTimeID = x.CheckInTimeID,
+                            CheckInTime = x.CheckInTime,
+                            IsActive = x.IsActive
+                        }).ToListAsync(),
+
+                CheckOutTimes = await _context.M_CheckOutTimes_MT
+                        .AsNoTracking()
+                        .Where(x => x.IsActive == 1)
+                        .OrderBy(x => x.CheckOutTime)
+                        .Select(x => new CheckOutTimeResponseDto
+                        {
+                            CheckOutTimeID = x.CheckOutTimeID,
+                            CheckOutTime = x.CheckOutTime,
+                            IsActive = x.IsActive
+                        }).ToListAsync(),
             };
 
             return Ok(data);

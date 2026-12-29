@@ -11,5 +11,6 @@ namespace Renteffy.Application.DTOs.Registration.Request
         public string Password { get; set; }
         public string Mobile { get; set; }
         public List<int>? VibeIds { get; set; }
+        public string? ClientType { get; set; }
     }
 }
